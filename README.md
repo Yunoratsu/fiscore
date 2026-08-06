@@ -19,10 +19,10 @@ O sistema elimina o trabalho manual repetitivo, automatizando a emissão de bole
 
 <div align="center">
 
-<img src="docs/demo.png" alt="Demonstração Fiscore" width="100%"/>
+<img src="Docs/demo.png" alt="Demonstração Fiscore" width="100%"/>
 
 Aba Configurações (Credenciais e certificados)
-<img src="docs/demo.gif" alt="Aba Configurações" width="100%"/>
+<img src="Docs/demo.gif" alt="Aba Configurações" width="100%"/>
 
 
 *Interface moderna em CustomTkinter com console de logs em tempo real e painel de controle otimizado.*
