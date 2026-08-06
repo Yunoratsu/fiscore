@@ -1,0 +1,37 @@
+# Python / Ambientes Virtuais
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build e Compilação do PyInstaller
+build/
+dist/
+*.spec
+
+# Compilação do Inno Setup (caso gere na mesma pasta)
+Output/
+*.exe
+
+# Logs e Banco de Dados Locais
+logs/
+*.log
+*.db
+*.sqlite3
+
+# Credenciais e Certificados Sensíveis (CRÍTICO)
+.env
+*.pem
+*.key
+*.crt
+*.pfx
+
+
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
